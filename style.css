@@ -1154,3 +1154,6 @@ body .case-body>:is(.case-media,.case-carousel,.case-video-source):has(+ br + a.
  .cv-heading .cv-download-stack{align-self:flex-start;align-items:flex-start;}
  .cv-intro .cv-photo-wrap{width:100%;max-width:none;min-width:0;}
 }
+
+/* CV program captions only; existing layout unchanged. */
+.cv-card-tools .tools-grid>div>small{font-size:12px;line-height:1.2;text-align:center;color:var(--text);max-width:100%;overflow-wrap:normal}
