@@ -1157,3 +1157,10 @@ body .case-body>:is(.case-media,.case-carousel,.case-video-source):has(+ br + a.
 
 /* CV program captions only; existing layout unchanged. */
 .cv-card-tools .tools-grid>div>small{font-size:12px;line-height:1.2;text-align:center;color:var(--text);max-width:100%;overflow-wrap:normal}
+
+/* Card tags: improve readability in both featured and all projects. */
+#work .project-card .tags, #all .index-card .index-tags { font-size:12px; font-weight:400; color:#50565e; }
+#work .project-card .tags .tag-chip, #all .index-card .index-tags .tag-chip { font-size:inherit; font-weight:inherit; }
+@media(max-width:700px){
+ #work .project-card .tags, #all .index-card .index-tags { font-size:12px; }
+}
