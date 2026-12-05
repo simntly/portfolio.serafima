@@ -1204,3 +1204,26 @@ body .case-head .case-meta > div > .case-tags .tag-chip {
   #all .index-card .index-tags { font-size: 12px !important; }
   body .case-head .case-meta > div > .case-tags.case-meta-value { font-size: 14px !important; }
 }
+
+
+/* Equal, compact tag separators in featured cards and the project catalog. */
+#work .project-card .tags,
+#all .index-card .index-tags {
+  column-gap: 0 !important;
+}
+#work .project-card .tags .tag-chip,
+#all .index-card .index-tags .tag-chip {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+}
+#work .project-card .tags .tag-chip:not(:last-child)::after,
+#all .index-card .index-tags .tag-chip:not(:last-child)::after {
+  content: '\00b7';
+  margin: 0 6px !important;
+  padding: 0 !important;
+  white-space: nowrap;
+  font-size: inherit;
+  line-height: inherit;
+  flex: none;
+}
