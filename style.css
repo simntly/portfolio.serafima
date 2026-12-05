@@ -1164,3 +1164,36 @@ body .case-body>:is(.case-media,.case-carousel,.case-video-source):has(+ br + a.
 @media(max-width:700px){
  #work .project-card .tags, #all .index-card .index-tags { font-size:12px; }
 }
+
+
+/* Final tag sizing: readable metadata across featured cards, all-project cards and project pages. */
+#work .project-card .tags,
+#all .index-card .index-tags {
+  font-size: 15px !important;
+  line-height: 1.35 !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  color: #50565e !important;
+  gap: 0 5px !important;
+}
+#work .project-card .tags .tag-chip,
+#all .index-card .index-tags .tag-chip {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  font-weight: inherit !important;
+}
+body .case-head .case-meta > div > .case-tags.case-meta-value {
+  font-size: 16px !important;
+  line-height: 1.45 !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+body .case-head .case-meta > div > .case-tags .tag-chip {
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+@media (max-width: 700px) {
+  #work .project-card .tags,
+  #all .index-card .index-tags { font-size: 13px !important; }
+  body .case-head .case-meta > div > .case-tags.case-meta-value { font-size: 14px !important; }
+}
