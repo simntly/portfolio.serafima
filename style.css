@@ -177,12 +177,12 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img,vide
 
 
 /* Tags wrap as complete labels so separators never hang at line starts */
-.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:13px;font-size:10px;line-height:1.1;letter-spacing:.02em;text-transform:none;color:var(--muted)}
-.tag-chip{display:inline-flex;align-items:center;max-width:100%;padding:5px 8px;border:1px solid var(--line);border-radius:var(--pill);background:rgba(255,255,255,.54);color:var(--muted);font:inherit;letter-spacing:inherit;text-transform:inherit;line-height:1.1;white-space:nowrap}
-.index-tags,.case-tags{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:0}
-.index-tags .tag-chip{padding:4px 6px;font-size:9px;letter-spacing:0;line-height:1}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:13px;font-size:12px;line-height:1.18;letter-spacing:.01em;text-transform:none;color:#5e6777}
+.tag-chip{display:inline-flex;align-items:center;max-width:100%;padding:6px 9px;border:1px solid var(--line);border-radius:var(--pill);background:rgba(255,255,255,.72);color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;line-height:1.18;white-space:nowrap}
+.index-tags,.case-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:2px}
+.index-tags .tag-chip{padding:5px 8px;font-size:11px;letter-spacing:0;line-height:1.1}
 .case-tags .tag-chip{background:var(--blue-soft);border-color:transparent;color:var(--blue)}
-@media(max-width:700px){.tags{gap:5px;font-size:10px}.tag-chip{padding:4px 7px}.index-tags{gap:3px}.index-tags .tag-chip{font-size:8px;padding:4px 5px}}
+@media(max-width:700px){.tags{gap:5px;font-size:11px}.tag-chip{padding:5px 8px}.index-tags{gap:4px}.index-tags .tag-chip{font-size:10px;padding:4px 7px}}
 
 /* Match the gap after the all-projects divider to the gap before it. */
 .feature{padding-bottom:0}
