@@ -132,7 +132,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img,vide
 .tool{overflow:hidden;padding:0}
 .tool img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
 .tool.neural{background:#fff;border:1px solid var(--line)}
-.tool.neural img{object-fit:contain;padding:3px}
+.tool.neural img{object-fit:contain;padding:3px}.tool.claude-icon{background:transparent;border:0}.tool.claude-icon img{object-fit:cover;padding:0;transform:scale(1.04)}
 .case-embed iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:var(--radius)}
 .reel-art video{display:block;width:100%;height:100%;object-fit:cover}
 .reel-art small{pointer-events:none}
@@ -938,7 +938,7 @@ body.samarkand-active .case-body>.case-media.samarkand-lead-media img{display:bl
 .role-copy .cv-result{color:var(--ink);font-weight:700}
 
 /* Keep direct CV experience bullets in aligned two-column rows. */
-.role-copy>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-template-rows:none;columns:initial;column-count:initial;gap:6px 28px}
+.role-copy>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-template-rows:none;columns:initial;column-count:initial;gap:6px 48px}
 .role-copy>ul>li{break-inside:auto;margin:0}
 .skill-content-nowrap{white-space:nowrap}
 @media(max-width:700px){.role-copy>ul{grid-template-columns:1fr}}
