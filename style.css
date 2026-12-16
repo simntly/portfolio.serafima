@@ -1338,3 +1338,57 @@ body .case-head .case-meta > div > .case-meta-value:is(.case-role, .case-tags) .
     line-height: 1.4 !important;
   }
 }
+
+
+/* Portfolio typography refinements — 2026-12-16, pass 2.
+   Applies consistently across the landing page, project index, and project pages.
+   No project content, media, layout, or colors are changed. */
+
+/* Keep the two-line name in the header at the same leading rhythm as the nav. */
+.brand,
+.header nav {
+  line-height: 1.15 !important;
+}
+
+/* Make the two primary action labels a little lighter. */
+.hero-reel,
+.header-contact {
+  font-weight: 500 !important;
+}
+
+/* Give the large section titles a little more breathing room on every page. */
+.section-top h2,
+.intro-band h2,
+.reel-heading h2,
+.footer h2 {
+  line-height: 1.08 !important;
+}
+
+/* Project names in featured cards and the full project index. */
+.card-bottom h3 {
+  font-weight: 600 !important;
+  line-height: 1.16 !important;
+}
+
+.index-card-bottom h3 {
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+}
+
+/* Project title and supporting headings: slightly more open leading. */
+.case-head h1 {
+  font-weight: 600 !important;
+  line-height: 1.03 !important;
+}
+
+.case-head .desc {
+  line-height: 1.58 !important;
+}
+
+body .case-body .lead {
+  line-height: 1.38 !important;
+}
+
+.case-media-heading h2 {
+  line-height: 1.14 !important;
+}
