@@ -1227,3 +1227,114 @@ body .case-head .case-meta > div > .case-tags .tag-chip {
   line-height: inherit;
   flex: none;
 }
+
+
+/* Portfolio typography update — 2026-12-16
+   Shared heading hierarchy, lighter navigation controls, and unified case metadata.
+   Intentionally leaves project-body subheadings and all project content untouched. */
+
+.hero-copy h1 {
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
+
+.case-head h1,
+.cv-heading h1 {
+  font-weight: 600 !important;
+}
+
+/* Main section headings: approximately 6% smaller, with a consistent 600 weight. */
+.section-top h2 {
+  font-size: clamp(53px, 6.58vw, 94px) !important;
+  font-weight: 600 !important;
+}
+
+.intro-band h2 {
+  font-size: clamp(52px, 6.1vw, 83px) !important;
+  font-weight: 600 !important;
+}
+
+.reel-heading h2 {
+  font-size: clamp(53px, 6.58vw, 94px) !important;
+  font-weight: 600 !important;
+}
+
+.footer h2 {
+  font-size: clamp(55px, 6.58vw, 94px) !important;
+  font-weight: 600 !important;
+}
+
+.cv-card h2 {
+  font-size: clamp(32px, 3.2vw, 43px) !important;
+  font-weight: 600 !important;
+}
+
+.cv-card-achievements h2 {
+  font-size: clamp(32px, 3.3vw, 45px) !important;
+  font-weight: 600 !important;
+}
+
+/* Keep navigation and action labels clear without the extra-heavy appearance. */
+.header nav,
+.header-contact,
+.hero-reel,
+.pill,
+.cv-download,
+.cv-download-secondary,
+.filter-link,
+.footer-mail,
+.under-link {
+  font-weight: 600 !important;
+}
+
+/* The two project metadata columns use exactly the same typography. */
+body .case-head .case-meta {
+  font-family: Inter, Arial, sans-serif !important;
+}
+
+body .case-head .case-meta > div > b {
+  font-family: Inter, Arial, sans-serif !important;
+}
+
+body .case-head .case-meta > div > .case-meta-value:is(.case-role, .case-tags),
+body .case-head .case-meta > div > .case-meta-value:is(.case-role, .case-tags) .tag-chip {
+  font-family: Inter, Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.45 !important;
+  color: var(--text) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 900px) {
+  .section-top h2,
+  .intro-band h2,
+  .reel-heading h2 {
+    font-size: clamp(49px, 6.58vw, 73px) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-copy h1 {
+    line-height: 1 !important;
+  }
+
+  .section-top h2,
+  .intro-band h2,
+  .reel-heading h2 {
+    font-size: clamp(43px, 9.4vw, 64px) !important;
+  }
+
+  .footer h2 {
+    font-size: clamp(45px, 9.4vw, 64px) !important;
+  }
+
+  body .case-head .case-meta > div > .case-meta-value:is(.case-role, .case-tags),
+  body .case-head .case-meta > div > .case-meta-value:is(.case-role, .case-tags) .tag-chip {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+  }
+}
