@@ -1392,3 +1392,56 @@ body .case-body .lead {
 .case-media-heading h2 {
   line-height: 1.14 !important;
 }
+
+
+/* Portfolio letter-spacing normalization — 2026-12-16, pass 3.
+   Keeps the navigation at its original tracking, matches the brand to it,
+   and unifies headings/subheadings across the landing page and every case page. */
+:root {
+  --portfolio-heading-tracking: -0.045em;
+  --portfolio-subheading-tracking: 0;
+}
+
+/* Header: restore the original nav tracking and give the two-line name the same value. */
+.brand,
+.header nav {
+  letter-spacing: 0.045em !important;
+}
+
+/* One tracking value for every display heading and project title. */
+.hero-copy h1,
+.cv-heading h1,
+.section-top h2,
+.intro-band h2,
+.reel-heading h2,
+.footer h2,
+.cv-card h2,
+.card-bottom h3,
+.index-card-bottom h3,
+.index-category-heading h3,
+.feature-caption strong,
+.case-head h1,
+.case-body .lead,
+.case-media-heading h2 {
+  letter-spacing: var(--portfolio-heading-tracking) !important;
+}
+
+/* One neutral tracking value for project subtitles and supporting copy. */
+.case-head .desc,
+.case-media-heading p,
+.reel-heading p,
+.section-top p,
+.case-cols p,
+.case-meta .case-meta-value,
+.card-summary {
+  letter-spacing: var(--portfolio-subheading-tracking) !important;
+}
+
+
+/* Keep the compact mobile menu at its original tracking and match the brand to it. */
+@media (max-width: 700px) {
+  .brand,
+  .header nav {
+    letter-spacing: 0.025em !important;
+  }
+}
