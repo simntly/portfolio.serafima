@@ -1445,3 +1445,75 @@ body .case-body .lead {
     letter-spacing: 0.025em !important;
   }
 }
+
+
+/* Targeted portfolio polish: index tracking, responsive tags, play glyph and paragraph spacing. */
+#all .index-card-bottom h3 { letter-spacing: -0.025em !important; }
+
+#work .project-card .tags,
+#all .index-card .index-tags,
+body .case-head .case-meta > div > .case-tags.case-meta-value {
+  display:flex !important;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  justify-content:flex-start;
+  gap:2px 0 !important;
+  min-width:0;
+}
+#work .project-card .tags .tag-chip,
+#all .index-card .index-tags .tag-chip,
+body .case-head .case-meta > div > .case-tags .tag-chip {
+  display:inline-flex !important;
+  flex:0 0 auto;
+  align-items:baseline;
+  white-space:nowrap !important;
+}
+#work .project-card .tags .tag-chip:not(:last-child)::after,
+#all .index-card .index-tags .tag-chip:not(:last-child)::after,
+body .case-head .case-meta > div > .case-tags .tag-chip:not(:last-child)::after {
+  content:'·';
+  margin:0 3px !important;
+  padding:0 !important;
+  white-space:nowrap;
+  flex:none;
+  font:inherit;
+}
+#work .project-card .tags .tag-chip.tag-row-last::after,
+#all .index-card .index-tags .tag-chip.tag-row-last::after,
+body .case-head .case-meta > div > .case-tags .tag-chip.tag-row-last::after {
+  visibility:hidden;
+}
+@media (max-width:700px) {
+  #work .project-card .tags,
+  #all .index-card .index-tags,
+  body .case-head .case-meta > div > .case-tags.case-meta-value,
+  body .case-head .case-meta > div > .case-tags .tag-chip {
+    line-height:1.25 !important;
+  }
+}
+.kinescope-play .play-icon {
+  display:block;
+  width:25px;
+  height:25px;
+  fill:currentColor;
+  stroke:none;
+  margin-left:2px;
+  pointer-events:none;
+}
+.case-logic > div > p + p { margin-top:0.85em; }
+
+body.karlsson-active .case-body > .karlsson-theatre-video {
+  position:relative;
+  aspect-ratio:16 / 9;
+  width:100%;
+  padding:0;
+  overflow:hidden;
+  border-radius:0 !important;
+}
+body.karlsson-active .case-body > .karlsson-theatre-video > video {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:0 !important;
+}
