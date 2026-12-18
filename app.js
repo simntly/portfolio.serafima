@@ -95,6 +95,21 @@ window.addEventListener('resize',syncTagSeparators);
 if(document.fonts?.ready)document.fonts.ready.then(syncTagSeparators);
 
 const tagMarkup=value=>String(value||'').split(/\s*·\s*/).filter(Boolean).map(tag=>'<span class="tag-chip">'+tag+'</span>').join('');
+// Compact labels are presentation-only. Full project tags and filters remain unchanged.
+const mobileIndexLabels={
+ karlsson:'Айдентика · Моушн · Сувениры',
+ computer:'Эксплейнер · Инфографика',
+ amazing:'Моушн · Промо видео',
+ fingers:'Моушн · Иллюстрации',
+ trevoga:'Моушн · Клип',
+ twin:'Моушн · Авторские титры'
+};
+function indexTagMarkup(p){
+ const full=p.indexLabel||p.type;
+ const compact=mobileIndexLabels[p.id]||full;
+ return '<div class="index-tags index-tags-desktop">'+tagMarkup(full)+'</div><div class="index-tags index-tags-mobile">'+tagMarkup(compact)+'</div>';
+}
+
 const card=p=>'<a class="project-card" href="#project/'+p.id+'"><div class="project-image" style="background:'+(p.cardBg||'#e9edf2')+'"><img src="'+A+p.cover+'" alt="'+p.title+'" loading="lazy" style="object-position:'+(p.position||'center')+';object-fit:'+(p.fit||'contain')+'"></div><div class="card-bottom"><div><h3>'+p.title+'</h3></div><span>↗︎</span></div><p class="card-summary">'+(p.teaser||p.intro)+'</p><div class="tags">'+tagMarkup(p.type)+'</div></a>';
 byId('selected').innerHTML=['karlsson','samarkand','computer','tmh'].map(id=>projects.find(p=>p.id===id)).filter(Boolean).map(card).join('');
 const indexCategories=[
@@ -110,7 +125,7 @@ function renderIndex(category='all'){
  const projectOrder=['karlsson','samarkand','computer','tmh','amazing','fingers','cpp-explainer','catalog','research','trevoga','twin'];
  allProjects.sort((a,b)=>{const ai=projectOrder.indexOf(a.id),bi=projectOrder.indexOf(b.id);return (ai<0?projectOrder.length:ai)-(bi<0?projectOrder.length:bi)});
  const visible=allProjects.filter(p=>category==='all'||(p.filters||[p.filter]).includes(category));
- const cards=visible.map((p,index)=>'<a class="index-card index-card-'+p.id+'" href="#project/'+p.id+'"><div class="index-thumb" style="background:'+(p.cardBg||'#e8ecf2')+'"><img src="'+A+p.cover+'" alt="'+p.title+'" loading="lazy" style="object-position:'+(p.position||'center')+';object-fit:'+(p.fit||'cover')+'"></div><div class="index-card-bottom"><div><h3>'+p.title+'</h3><div class="index-tags">'+tagMarkup(p.indexLabel||p.type)+'</div></div><b>↗︎</b></div></a>').join('');
+ const cards=visible.map((p,index)=>'<a class="index-card index-card-'+p.id+'" href="#project/'+p.id+'"><div class="index-thumb" style="background:'+(p.cardBg||'#e8ecf2')+'"><img src="'+A+p.cover+'" alt="'+p.title+'" loading="lazy" style="object-position:'+(p.position||'center')+';object-fit:'+(p.fit||'cover')+'"></div><div class="index-card-bottom"><div><h3>'+p.title+'</h3>'+indexTagMarkup(p)+'</div><b>↗︎</b></div></a>').join('');
  byId('project-index').innerHTML=cards;
  keepShortWordsWithNext(byId('project-index'));
  normalizeArrows(byId('project-index'));
