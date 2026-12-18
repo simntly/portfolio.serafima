@@ -1398,7 +1398,7 @@ body .case-body .lead {
    Keeps the navigation at its original tracking, matches the brand to it,
    and unifies headings/subheadings across the landing page and every case page. */
 :root {
-  --portfolio-heading-tracking: -0.045em;
+  --portfolio-heading-tracking: -0.02em;
   --portfolio-subheading-tracking: 0;
 }
 
@@ -1448,7 +1448,7 @@ body .case-body .lead {
 
 
 /* Targeted portfolio polish: index tracking, responsive tags, play glyph and paragraph spacing. */
-#all .index-card-bottom h3 { letter-spacing: -0.025em !important; }
+#all .index-card-bottom h3 { letter-spacing: var(--portfolio-heading-tracking) !important; }
 
 #work .project-card .tags,
 #all .index-card .index-tags,
@@ -1540,4 +1540,16 @@ body.karlsson-active .case-body > .karlsson-theatre-video > video {
 /* Project leads: open tracking for longer introductory text, all screens. */
 body .case-body .lead {
   letter-spacing: -0.02em !important;
+}
+
+
+/* Preserve the title layout; only allow emergency wrapping on narrow screens. */
+@media (max-width:700px) {
+  .case-head h1 {
+    overflow-wrap:anywhere;
+  }
+  body.samarkand-active .case-head h1 .samarkand-title-line {
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
 }
