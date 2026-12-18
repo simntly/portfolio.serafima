@@ -1536,3 +1536,8 @@ body.karlsson-active .case-body > .karlsson-theatre-video > video {
     margin-bottom:5px;
   }
 }
+
+/* Project leads: open tracking for longer introductory text, all screens. */
+body .case-body .lead {
+  letter-spacing: -0.02em !important;
+}
